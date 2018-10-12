@@ -1,1 +1,1 @@
-Footer1
+Copyright © 2018 Apple Inc. All rights reserved. Terms of Use | Privacy Policy | Updated: 2016-12-08
